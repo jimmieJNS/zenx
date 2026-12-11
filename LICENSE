@@ -1,0 +1,11 @@
+Proposed license: GNU General Public License v2.0
+(the same licence Zen Cart itself uses)
+
+Full text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+This license has NOT been confirmed yet. It is the proposal for the
+project owner to confirm before the first public release. Once confirmed,
+replace this file with the full GPL-2.0 licence text.
+
+Exception: the FreightQuote LTL Shipping plugin is GPL-3.0-or-later
+(see its own repo, zenx-freightquote-shipping).

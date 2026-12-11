@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zenX — a universal commerce template &amp; plugins for Zen Cart 2.2.2</title>
+<meta name="description" content="zenX is a Bootstrap 5.3 template and plugin collection for Zen Cart 2.2.2: social login, product tabs and videos, backups, barcode labels, freight quotes, and more.">
+<style>
+  :root { --navy:#17365d; --accent:#1d6fb8; --bg:#f6f8fa; --card:#ffffff; --text:#1f2937; --muted:#5b6b7a; --border:#dfe6ec; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
+  header { background:var(--navy); color:#fff; padding:3rem 1.5rem 2.5rem; text-align:center; }
+  header h1 { margin:0 0 .4rem; font-size:2.4rem; letter-spacing:.02em; }
+  header p { margin:.3rem auto; max-width:640px; color:#c9d6e4; }
+  header .tag { display:inline-block; margin-top:1rem; background:#ffffff22; border:1px solid #ffffff44; padding:.3rem .9rem; border-radius:999px; font-size:.9rem; }
+  main { max-width:960px; margin:0 auto; padding:2rem 1.5rem 3rem; }
+  h2 { color:var(--navy); border-bottom:2px solid var(--border); padding-bottom:.4rem; margin-top:2.5rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1rem; margin-top:1rem; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.1rem 1.2rem; }
+  .card h3 { margin:.1rem 0 .3rem; font-size:1.05rem; }
+  .card h3 a { color:var(--accent); text-decoration:none; }
+  .card h3 a:hover { text-decoration:underline; }
+  .card p { margin:.2rem 0; font-size:.95rem; color:var(--muted); }
+  .card .ver { font-size:.8rem; color:#7a8a99; }
+  .steps { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1rem 1.4rem; }
+  .steps li { margin:.45rem 0; }
+  .note { background:#fff8e1; border:1px solid #f0d48a; border-radius:8px; padding:.8rem 1rem; font-size:.95rem; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:2rem 1rem 3rem; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>zenX</h1>
+  <p>A universal commerce template and plugin collection for Zen Cart 2.2.2 — built on Bootstrap 5.3, mobile-first, with no core-file edits.</p>
+  <span class="tag">Zen Cart 2.2.2 &middot; Bootstrap 5.3 &middot; GPL-2.0 (proposed)</span>
+</header>
+<main>
+  <h2>Start here</h2>
+  <ol class="steps">
+    <li><strong>Install the template</strong> — <a href="https://github.com/JimmyJNS/zenx-template">zenx-template</a>: copy <code>jns_bootstrap5/</code> into <code>includes/templates/</code>, copy the language files, then select <strong>zenX</strong> under Tools &gt; Template Selection.</li>
+    <li><strong>Install Template Settings</strong> — <a href="https://github.com/JimmyJNS/zenx-template-settings">zenx-template-settings</a>: the settings panel for the template (branding, fonts, colours, toggles, calculators, reCAPTCHA, map, Ajax pop-up cart).</li>
+    <li><strong>Add the plugins you need</strong> — each installs on its own from Tools &gt; Plugin Manager. See below.</li>
+  </ol>
+
+  <h2>The template</h2>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/JimmyJNS/zenx-template">zenX Template</a></h3>
+      <p>The storefront itself. Draws the Product Tabs and Product Videos galleries, Collection Colors swatches, Ajax pop-up cart, quantity calculators, sale countdowns, and the Google Reviews badge.</p>
+      <p class="ver">v1.0.0 &middot; Zen Cart 2.2.2</p>
+    </div>
+  </div>
+
+  <h2>The plugins</h2>
+  <div class="grid">
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-add-customer">Add Customer</a></h3><p>Adds a Customers &gt; Add Customer form to admin — core has none.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-additional-images">Additional Images</a></h3><p>Admin gallery image manager: upload, reorder, make-main, import legacy <code>_01</code>/<code>_02</code> images.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-backup">Backup</a></h3><p>Files + database backups from Tools &gt; Backup, stored outside the web root, with scheduling and retention.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-barcode-labels">Barcode Labels</a></h3><p>Print Code 128 barcode labels (Avery sheets or thermal rolls) from Tools &gt; Barcode Labels.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-chatra-live-chat">Chatra Live Chat</a></h3><p>Manages the Chatra live-chat widget. Needs a Chatra account.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-customer-tax-exempt">Customer Tax Exempt</a></h3><p>Per-customer tax exemption (<code>ALL</code> or a list of tax descriptions).</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-login-as-customer">Login as Customer</a></h3><p>Secure admin Login as Customer / Place Order, with allow-list, token, reason, and audit log.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-printable-catalog">Printable Catalog</a></h3><p>Printable catalog / PDF builder by category and/or brand.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-product-tabs">Product Tabs</a></h3><p>Admin manager for product-page tabs. Storefront display needs the zenX template.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-product-videos">Product Videos</a></h3><p>Admin manager for multiple product videos. Storefront display needs the zenX template.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-report-price">Beat-a-Price / Report a Price</a></h3><p>Competitor price-report form with validation, storage, and email notification.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-shipping-insurance">Shipping Insurance</a></h3><p>Optional shipping insurance at checkout (order-total module <code>ot_insurance</code>).</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-social-login">Native Social Login</a></h3><p>Native OAuth/OIDC login — 13 providers, no OneAll or other intermediary.</p><p class="ver">v1.1.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-structured-data">Structured Data</a></h3><p>Schema.org JSON-LD for search engines: Product, breadcrumbs, organization, reviews, site search.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-template-settings">Template Settings</a></h3><p>Settings panel for the zenX template. <strong>Requires the zenX template.</strong></p><p class="ver">v1.0.0 &middot; Zen Cart 2.2.2</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-wholesale-address-book">Wholesale Address Book</a></h3><p>Wholesale customers get a larger address book (default 100) while retail keeps the store limit.</p><p class="ver">v1.0.0</p></div>
+    <div class="card"><h3><a href="https://github.com/JimmyJNS/zenx-freightquote-shipping">FreightQuote LTL Shipping</a></h3><p>Live LTL pallet-freight rates at cart estimate and checkout via the FreightQuote/Navisphere API. Quotes only, never books.</p><p class="ver">v2.0.0 &middot; Zen Cart 2.1.0+ &middot; GPL-3.0</p></div>
+  </div>
+
+  <h2>How the pieces fit together</h2>
+  <p>The <strong>template</strong> is the storefront and works on its own. <strong>Template Settings</strong> is its control panel. <strong>Product Tabs</strong> and <strong>Product Videos</strong> manage data in admin on any Zen Cart 2.2.x store, but shoppers only see them when the storefront template draws them — the zenX template does. Every other plugin is standalone.</p>
+  <p class="note"><strong>Note:</strong> the repo links on this page point to repositories that are being created. If a link shows a 404, that repo has not been published yet.</p>
+
+  <h2>Support &amp; contributing</h2>
+  <p>Report problems by opening an <strong>Issue</strong> on the repo for that plugin or template, with your Zen Cart version, the plugin/template version, and the steps to reproduce. Pull requests are welcome — keep changes focused and test them on a clean Zen Cart install.</p>
+  <p>Full instructions for every plugin and the template live in each repo's <strong>INSTRUCTIONS.md</strong>.</p>
+</main>
+<footer>
+  zenX — a universal commerce template &amp; plugins for Zen Cart 2.2.2 &middot; License: GPL-2.0 (proposed; FreightQuote GPL-3.0)
+</footer>
+</body>
+</html>
