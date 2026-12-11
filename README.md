@@ -67,4 +67,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests are welcome — keep chang
 
 ## License
 
-**Proposed license: GNU General Public License v2.0** (the same licence Zen Cart itself uses) — see [LICENSE](LICENSE). This license has **not been confirmed yet**; it is the proposal for the project owner to confirm before the first public release. Exception: FreightQuote LTL Shipping is GPL-3.0-or-later (see its own repo).
+Licensed under the **GNU General Public License v2.0** (the same licence Zen Cart itself uses) — see [LICENSE](LICENSE). Exception: FreightQuote LTL Shipping is GPL-3.0-or-later (see its own repo).
