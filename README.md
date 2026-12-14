@@ -4,43 +4,43 @@ A universal commerce template and plugin collection for **Zen Cart 2.2.2**, buil
 
 zenX is the storefront and toolkit built for a real working store and shared with the Zen Cart community. It works on its own, and the full feature set comes from the companion plugins below.
 
-- **Project home (once published):** https://JimmyJNS.github.io/zenx/
-- **Template repo:** [JimmyJNS/zenx-template](https://github.com/JimmyJNS/zenx-template) *(to be created — see [GITHUB-SETUP-CHECKLIST.md](../GITHUB-SETUP-CHECKLIST.md))*
+- **Project home (once published):** https://jimmieJNS.github.io/zenx/
+- **Template repo:** [jimmieJNS/zenx-template](https://github.com/jimmieJNS/zenx-template) *(to be created — see [GITHUB-SETUP-CHECKLIST.md](../GITHUB-SETUP-CHECKLIST.md))*
 - **Requires:** Zen Cart 2.2.2 (plugins: 2.2.0–2.2.2 unless noted; FreightQuote: 2.1.0+)
 
 ## Start here
 
-1. **Install the template** — [zenx-template](https://github.com/JimmyJNS/zenx-template): copy `jns_bootstrap5/` into `includes/templates/`, copy the language files, then select **zenX** under Tools > Template Selection.
-2. **Install zenX Template Settings** — [zenx-template-settings](https://github.com/JimmyJNS/zenx-template-settings): the settings panel for the template (branding, fonts, colours, toggles, calculators, reCAPTCHA, map, Ajax pop-up cart). Without it, the template runs on its defaults.
+1. **Install the template** — [zenx-template](https://github.com/jimmieJNS/zenx-template): copy `jns_bootstrap5/` into `includes/templates/`, copy the language files, then select **zenX** under Tools > Template Selection.
+2. **Install zenX Template Settings** — [zenx-template-settings](https://github.com/jimmieJNS/zenx-template-settings): the settings panel for the template (branding, fonts, colours, toggles, calculators, reCAPTCHA, map, Ajax pop-up cart). Without it, the template runs on its defaults.
 3. **Add the plugins you need** — each one installs on its own from Tools > Plugin Manager. See the list below.
 
 ## The template
 
 | Repo | What it is |
 |---|---|
-| [zenx-template](https://github.com/JimmyJNS/zenx-template) | The zenX template itself (`jns_bootstrap5`, display name **zenX**). Draws the Product Tabs and Product Videos galleries, Collection Colors swatches, Ajax pop-up cart, quantity calculators, sale countdowns, Google Reviews badge, and more. |
+| [zenx-template](https://github.com/jimmieJNS/zenx-template) | The zenX template itself (`jns_bootstrap5`, display name **zenX**). Draws the Product Tabs and Product Videos galleries, Collection Colors swatches, Ajax pop-up cart, quantity calculators, sale countdowns, Google Reviews badge, and more. |
 
 ## The plugins
 
 | Repo | Version | What it does |
 |---|---|---|
-| [zenx-add-customer](https://github.com/JimmyJNS/zenx-add-customer) | v1.0.0 | Adds a Customers > Add Customer form to admin (core has none). |
-| [zenx-additional-images](https://github.com/JimmyJNS/zenx-additional-images) | v1.0.0 | Admin gallery image manager: upload, reorder, make-main, import legacy `_01`/`_02` images. |
-| [zenx-backup](https://github.com/JimmyJNS/zenx-backup) | v1.0.0 | Files + database backups from Tools > Backup, stored outside the web root, with scheduling and retention. |
-| [zenx-barcode-labels](https://github.com/JimmyJNS/zenx-barcode-labels) | v1.0.0 | Print Code 128 barcode labels (Avery sheets or thermal rolls) from Tools > Barcode Labels. |
-| [zenx-chatra-live-chat](https://github.com/JimmyJNS/zenx-chatra-live-chat) | v1.0.0 | Manages the Chatra live-chat widget (ID, position, colour, visibility). Needs a Chatra account. |
-| [zenx-customer-tax-exempt](https://github.com/JimmyJNS/zenx-customer-tax-exempt) | v1.0.0 | Per-customer tax exemption (`ALL` or a list of tax descriptions). |
-| [zenx-login-as-customer](https://github.com/JimmyJNS/zenx-login-as-customer) | v1.0.0 | Secure admin Login as Customer / Place Order, with allow-list, token, reason, and audit log. |
-| [zenx-printable-catalog](https://github.com/JimmyJNS/zenx-printable-catalog) | v1.0.0 | Printable catalog / PDF builder by category and/or brand. |
-| [zenx-product-tabs](https://github.com/JimmyJNS/zenx-product-tabs) | v1.0.0 | Admin manager for product-page tabs (Description, Reviews, Product Resources, Specifications). Storefront display needs the zenX template. |
-| [zenx-product-videos](https://github.com/JimmyJNS/zenx-product-videos) | v1.0.0 | Admin manager for multiple product videos (uploads, YouTube/Vimeo, posters, ordering). Storefront display needs the zenX template. |
-| [zenx-report-price](https://github.com/JimmyJNS/zenx-report-price) | v1.0.0 | Beat-a-Price / Report a Price form with validation, storage, and email notification. |
-| [zenx-shipping-insurance](https://github.com/JimmyJNS/zenx-shipping-insurance) | v1.0.0 | Optional shipping insurance at checkout (order-total module `ot_insurance`). |
-| [zenx-social-login](https://github.com/JimmyJNS/zenx-social-login) | v1.1.0 | Native OAuth/OIDC login — 13 providers, no OneAll or other intermediary. |
-| [zenx-structured-data](https://github.com/JimmyJNS/zenx-structured-data) | v1.0.0 | Schema.org JSON-LD: Product, BreadcrumbList, Organization, LocalBusiness, FAQPage, Reviews, WebSite search. |
-| [zenx-template-settings](https://github.com/JimmyJNS/zenx-template-settings) | v1.0.0 | Settings panel for the zenX template. **Requires the zenX template.** |
-| [zenx-wholesale-address-book](https://github.com/JimmyJNS/zenx-wholesale-address-book) | v1.0.0 | Wholesale customers get a larger address book (default 100) while retail keeps the store limit. |
-| [zenx-freightquote-shipping](https://github.com/JimmyJNS/zenx-freightquote-shipping) | v2.0.0 | Live LTL pallet-freight rates at cart estimate and checkout via the FreightQuote/Navisphere API. Quotes only, never books. GPL-3.0-or-later. |
+| [zenx-add-customer](https://github.com/jimmieJNS/zenx-add-customer) | v1.0.0 | Adds a Customers > Add Customer form to admin (core has none). |
+| [zenx-additional-images](https://github.com/jimmieJNS/zenx-additional-images) | v1.0.0 | Admin gallery image manager: upload, reorder, make-main, import legacy `_01`/`_02` images. |
+| [zenx-backup](https://github.com/jimmieJNS/zenx-backup) | v1.0.0 | Files + database backups from Tools > Backup, stored outside the web root, with scheduling and retention. |
+| [zenx-barcode-labels](https://github.com/jimmieJNS/zenx-barcode-labels) | v1.0.0 | Print Code 128 barcode labels (Avery sheets or thermal rolls) from Tools > Barcode Labels. |
+| [zenx-chatra-live-chat](https://github.com/jimmieJNS/zenx-chatra-live-chat) | v1.0.0 | Manages the Chatra live-chat widget (ID, position, colour, visibility). Needs a Chatra account. |
+| [zenx-customer-tax-exempt](https://github.com/jimmieJNS/zenx-customer-tax-exempt) | v1.0.0 | Per-customer tax exemption (`ALL` or a list of tax descriptions). |
+| [zenx-login-as-customer](https://github.com/jimmieJNS/zenx-login-as-customer) | v1.0.0 | Secure admin Login as Customer / Place Order, with allow-list, token, reason, and audit log. |
+| [zenx-printable-catalog](https://github.com/jimmieJNS/zenx-printable-catalog) | v1.0.0 | Printable catalog / PDF builder by category and/or brand. |
+| [zenx-product-tabs](https://github.com/jimmieJNS/zenx-product-tabs) | v1.0.0 | Admin manager for product-page tabs (Description, Reviews, Product Resources, Specifications). Storefront display needs the zenX template. |
+| [zenx-product-videos](https://github.com/jimmieJNS/zenx-product-videos) | v1.0.0 | Admin manager for multiple product videos (uploads, YouTube/Vimeo, posters, ordering). Storefront display needs the zenX template. |
+| [zenx-report-price](https://github.com/jimmieJNS/zenx-report-price) | v1.0.0 | Beat-a-Price / Report a Price form with validation, storage, and email notification. |
+| [zenx-shipping-insurance](https://github.com/jimmieJNS/zenx-shipping-insurance) | v1.0.0 | Optional shipping insurance at checkout (order-total module `ot_insurance`). |
+| [zenx-social-login](https://github.com/jimmieJNS/zenx-social-login) | v1.1.0 | Native OAuth/OIDC login — 13 providers, no OneAll or other intermediary. |
+| [zenx-structured-data](https://github.com/jimmieJNS/zenx-structured-data) | v1.0.0 | Schema.org JSON-LD: Product, BreadcrumbList, Organization, LocalBusiness, FAQPage, Reviews, WebSite search. |
+| [zenx-template-settings](https://github.com/jimmieJNS/zenx-template-settings) | v1.0.0 | Settings panel for the zenX template. **Requires the zenX template.** |
+| [zenx-wholesale-address-book](https://github.com/jimmieJNS/zenx-wholesale-address-book) | v1.0.0 | Wholesale customers get a larger address book (default 100) while retail keeps the store limit. |
+| [zenx-freightquote-shipping](https://github.com/jimmieJNS/zenx-freightquote-shipping) | v2.0.0 | Live LTL pallet-freight rates at cart estimate and checkout via the FreightQuote/Navisphere API. Quotes only, never books. GPL-3.0-or-later. |
 
 Each repo has its own **README.md** and **INSTRUCTIONS.md** with full install steps, every setting, and day-to-day use.
 
